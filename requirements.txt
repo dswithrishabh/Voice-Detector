@@ -1,0 +1,22 @@
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.1
+pydub>=0.25.1
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Classical ML
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Deep Learning (optional CNN)
+tensorflow>=2.14.0
+
+# API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Utilities
+pydantic>=2.5.0
+python-dotenv>=1.0.0
